@@ -1,6 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
 
 @import "tailwindcss";
+
+@theme {
+  /* Todo design tokens */
+  --color-todo-bg: #0d0d0f;
+  --color-todo-card: #17171a;
+  --color-todo-border: #2a2a30;
+  --color-todo-text: #f0f0f2;
+  --color-todo-muted: #6b6b78;
+  --color-todo-accent: #6c8cff;
+  --color-todo-danger: #ff6060;
+
+  --font-sans: 'Inter', 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
 
 * {
   box-sizing: border-box;
@@ -9,8 +22,8 @@
 body {
   margin: 0;
   padding: 0;
-  background: #070707;
-  color: white;
-  font-family: 'Poppins', sans-serif;
+  background: #0d0d0f;
+  color: #f0f0f2;
+  font-family: 'Inter', 'Poppins', sans-serif;
   -webkit-font-smoothing: antialiased;
 }

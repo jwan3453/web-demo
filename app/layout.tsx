@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Crypto Wallet",
-  description: "Crypto Wallet Mobile App",
+  title: "Todo List — 我的任务",
+  description: "简洁高效的任务管理工具",
 };
 
 export default function RootLayout({
